@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+	<Catalogue xmlns="urn:oasis:names:specification:ubl:schema:xsd:Catalogue-2" 
+			   xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			   xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+		<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue:3</cbc:CustomizationID>
+		<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_only:3</cbc:ProfileID>
+		<cbc:ID>GNE13KLIMA-2500x900</cbc:ID>
+		<cbc:IssueDate>2026-01-20</cbc:IssueDate>
+
+		<cac:ValidityPeriod>
+			<cbc:StartDate>2026-01-20</cbc:StartDate>
+		</cac:ValidityPeriod>
+
+		<cac:ProviderParty>
+			<cbc:EndpointID schemeID="0007">5562412592</cbc:EndpointID>
+			<cac:PostalAddress>
+				<cac:Country>
+					<cbc:IdentificationCode>SE</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:PostalAddress>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>Saint-Gobain Sweden AB / Gyproc</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:ProviderParty>
+
+		<cac:ReceiverParty>
+			<cbc:EndpointID schemeID="0007">5564395936</cbc:EndpointID>
+			<cac:PostalAddress>
+				<cac:Country>
+					<cbc:IdentificationCode>SE</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:PostalAddress>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>BEAst AB</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:ReceiverParty>
+
+		<cac:CatalogueLine>
+			<cbc:ID>1</cbc:ID>
+			<cac:Item>
+				<cbc:Name>Gyproc GNE 13 Normal Klima 2500x900</cbc:Name>
+				<cac:SellersItemIdentification>
+					<cbc:ID>5200936307</cbc:ID>
+				</cac:SellersItemIdentification>
+				<cac:StandardItemIdentification>
+					<cbc:ID schemeID="0160">7318937172305</cbc:ID>
+					<!-- https://www.gs1.org/services/verified-by-gs1/results?gtin=7340212201417 -->
+				</cac:StandardItemIdentification>
+
+				<!-- Grunddata format/vikt -->
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Längd</cbc:Name>
+					<cbc:Value>2500 mm</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Bredd</cbc:Name>
+					<cbc:Value>900 mm</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Tjocklek</cbc:Name>
+					<cbc:Value>12,5 mm</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Area per skiva</cbc:Name>
+					<cbc:Value>2,25 m²</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Vikt per skiva</cbc:Name>
+					<cbc:Value>20,25 kg</cbc:Value>
+				</cac:AdditionalItemProperty>
+
+				<!-- Egenskaper från produktdatablad -->
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Produktbeskrivning</cbc:Name>
+					<cbc:Value>Standardgipsskiva för väggar och tak i torra miljöer, med bra brand- och ljudegenskaper. CO₂-fri produktion (Klima).</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Brandklass enligt SS-EN 13501-1</cbc:Name>
+					<cbc:Value>A2-s1,d0</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Värmeledningsförmåga</cbc:Name>
+					<cbc:Value>0,25 W/m·K</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Luftgenomsläpplighet</cbc:Name>
+					<cbc:Value>4500 m³/m²·s·Pa</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Klimatpåverkan GWP A1-A3</cbc:Name>
+					<cbc:Value>≈0,58 kg CO₂e/m²</cbc:Value>
+				</cac:AdditionalItemProperty>
+				<cac:AdditionalItemProperty>
+					<cbc:Name>Miljö</cbc:Name>
+					<cbc:Value>SundaHus klass A (Klima-serien)</cbc:Value>
+				</cac:AdditionalItemProperty>
+
+			</cac:Item>
+		</cac:CatalogueLine>
+	</Catalogue>
+

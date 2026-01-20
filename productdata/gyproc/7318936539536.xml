@@ -1,0 +1,164 @@
+<Catalogue xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+           xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+           xmlns="urn:oasis:names:specification:ubl:schema:xsd:Catalogue-2">
+    <!--https://staging-8a6a-beastbyggbranschenselektroniskaaffrsstandard.wpcomstaging.com/wp-content/productdata/7318936539536.xml-->
+    <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue:3</cbc:CustomizationID>
+    <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_only:3</cbc:ProfileID>
+    <cbc:ID>GNE13</cbc:ID>
+    <cbc:IssueDate>2024-08-26</cbc:IssueDate>
+    <cac:ValidityPeriod>
+        <cbc:StartDate>2024-08-26</cbc:StartDate>
+    </cac:ValidityPeriod>
+    <cac:ProviderParty>
+        <cbc:EndpointID schemeID="0007">5562412592</cbc:EndpointID>
+        <cac:PostalAddress>
+            <cac:Country>
+                <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+            </cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyLegalEntity>
+            <cbc:RegistrationName>Saint-Gobain Sweden AB, Gyproc</cbc:RegistrationName>
+        </cac:PartyLegalEntity>
+    </cac:ProviderParty>
+    <cac:ReceiverParty>
+        <cbc:EndpointID schemeID="0007">5564395936</cbc:EndpointID>
+        <cac:PostalAddress>
+            <cac:Country>
+                <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+            </cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyLegalEntity>
+            <cbc:RegistrationName>BEAst AB</cbc:RegistrationName>
+        </cac:PartyLegalEntity>
+    </cac:ReceiverParty>
+    <cac:CatalogueLine>
+        <cbc:ID>1</cbc:ID>
+        <cac:Item>
+            <cbc:Description>Ergonomisk standardgipsskiva med bra universella brand- och
+                ljudegenskaper för användning i de flesta typer av vägg- och takkonstruktioner i
+                torra miljöer.</cbc:Description>
+            <cbc:Name>Gyproc GNE 13 VPL F 2500x900</cbc:Name>
+            <cac:SellersItemIdentification>
+                <cbc:ID>5200432002</cbc:ID>
+            </cac:SellersItemIdentification>
+            <cac:StandardItemIdentification>
+                <cbc:ID schemeID="0160">7318936539536</cbc:ID>
+            </cac:StandardItemIdentification>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>CE-beteckning</cbc:Name>
+                <cbc:Value>A-12,5</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Kanttyp Långkant</cbc:Name>
+                <cbc:Value>Försänkt, kartongklädd</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Kanttyp Kortkant</cbc:Name>
+                <cbc:Value>Rak, skuren</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Klimatavtryck (GWP-GHG) Enligt EPD A1–A3</cbc:Name>
+                <cbc:Value>2,14 kg CO₂e/m²</cbc:Value>
+                <cbc:ValueQuantity unitCode="KGM">2.14</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Värmeledningstal</cbc:Name>
+                <cbc:Value>0,25 W/m.K</cbc:Value>
+                <cbc:ValueQuantity unitCode="D53">0.25</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Ånggenomgångsmotstånd</cbc:Name>
+                <cbc:Value>4500 m³/m²·s·Pa</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Diffusionsmotståndsfaktor</cbc:Name>
+                <cbc:Value>10</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Böjhållfasthet på längs</cbc:Name>
+                <cbc:Value>6,2 MPa</cbc:Value>
+                <cbc:ValueQuantity unitCode="MPA">6.2</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Böjhållfasthet på tvärs</cbc:Name>
+                <cbc:Value>2,4 MPa</cbc:Value>
+                <cbc:ValueQuantity unitCode="MPA">2.4</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Skjuvkapacitet</cbc:Name>
+                <cbc:Value>370 N</cbc:Value>
+                <cbc:ValueQuantity unitCode="NEW">370</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Produktkategori</cbc:Name>
+                <cbc:Value>Gipsskiva</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Tjocklek</cbc:Name>
+                <cbc:Value>12,5 mm</cbc:Value>
+                <cbc:ValueQuantity unitCode="MMT">12.5</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Bredd</cbc:Name>
+                <cbc:Value>900 mm</cbc:Value>
+                <cbc:ValueQuantity unitCode="MMT">900</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Längd</cbc:Name>
+                <cbc:Value>2500 mm</cbc:Value>
+                <cbc:ValueQuantity unitCode="MMT">2500</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Vikt per skiva</cbc:Name>
+                <cbc:Value>22,68 kg</cbc:Value>
+                <cbc:ValueQuantity unitCode="KGM">22.68</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Vikt per m²</cbc:Name>
+                <cbc:Value>10,8 kg/m²</cbc:Value>
+                <cbc:ValueQuantity unitCode="KGM">10.8</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Yta</cbc:Name>
+                <cbc:Value>2,25 m²</cbc:Value>
+                <cbc:ValueQuantity unitCode="MTK">2.25</cbc:ValueQuantity>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>CE-märkt</cbc:Name>
+                <cbc:Value>Ja</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Prestandadeklaration</cbc:Name>
+                <cbc:Value>Ja</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Produktstandard</cbc:Name>
+                <cbc:Value>EN 520</cbc:Value>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>BASTA</cbc:Name>
+                <cbc:Value>BASTA</cbc:Value>
+                <cbc:ValueQualifier>Miljömärkning</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Svanen</cbc:Name>
+                <cbc:Value>Ja</cbc:Value>
+                <cbc:ValueQualifier>Miljömärkning</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+                <cbc:Name>Byggvarubedömningen</cbc:Name>
+                <cbc:Value>Ja</cbc:Value>
+                <cbc:ValueQualifier>Miljömärkning</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:ManufacturerParty>
+                <cac:PartyName>
+                    <cbc:Name>Saint-Gobain Sweden AB, Gyproc</cbc:Name>
+                </cac:PartyName>
+            </cac:ManufacturerParty>
+            <cac:Dimension>
+                <cbc:AttributeID>AAF</cbc:AttributeID>
+                <cbc:Measure unitCode="KGM">20.25</cbc:Measure>
+            </cac:Dimension>
+        </cac:Item>
+    </cac:CatalogueLine>
+</Catalogue>

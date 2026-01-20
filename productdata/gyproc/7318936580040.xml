@@ -1,0 +1,124 @@
+<Catalogue xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+    xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+    xmlns="urn:oasis:names:specification:ubl:schema:xsd:Catalogue-2">
+<!--https://www.gyproc.se/produkter/gipsskivor-och-andra-byggskivor/vatrumsskivor/gyproc-gae-13-aquaroc-ergo#marketing-description-->
+<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue:3</cbc:CustomizationID>
+<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_only:3</cbc:ProfileID>
+<cbc:ID>GAE13</cbc:ID>
+<cbc:IssueDate>2024-09-25</cbc:IssueDate>
+<cac:ValidityPeriod>
+    <cbc:StartDate>2024-09-25</cbc:StartDate>
+</cac:ValidityPeriod>
+<cac:ProviderParty>
+    <cbc:EndpointID schemeID="0007">5562412592</cbc:EndpointID>
+    <cac:PostalAddress>
+        <cac:Country>
+            <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+        </cac:Country>
+    </cac:PostalAddress>
+    <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Saint-Gobain Sweden AB, Gyproc</cbc:RegistrationName>
+    </cac:PartyLegalEntity>
+</cac:ProviderParty>
+<cac:ReceiverParty>
+    <cbc:EndpointID schemeID="0007">5564395936</cbc:EndpointID>
+    <cac:PostalAddress>
+        <cac:Country>
+            <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+        </cac:Country>
+    </cac:PostalAddress>
+    <cac:PartyLegalEntity>
+        <cbc:RegistrationName>BEAst AB</cbc:RegistrationName>
+    </cac:PartyLegalEntity>
+</cac:ReceiverParty>
+<cac:CatalogueLine>
+    <cbc:ID>1</cbc:ID>
+    <cac:Item>
+        <cbc:Description>Gyproc GAE 13 AquaRoc Ergo är en robust och fukttålig gipsskiva för våtrum
+            och andra fuktutsatta miljöer. Skivan har hög formstabilitet och är enkel att hantera
+            och montera tack vare sin låga vikt och ergonomiska format.</cbc:Description>
+        <cbc:Name>Gyproc GAE 13 R 1200x900</cbc:Name>
+        <cac:SellersItemIdentification>
+            <cbc:ID>5200543720</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:StandardItemIdentification>
+            <cbc:ID schemeID="0160">7318936580040</cbc:ID>
+        </cac:StandardItemIdentification>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Produktkategori</cbc:Name>
+            <cbc:Value>Våtrumsskiva</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Tjocklek</cbc:Name>
+            <cbc:Value>12,5 mm</cbc:Value>
+            <cbc:ValueQuantity unitCode="MMT">12.5</cbc:ValueQuantity>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Bredd</cbc:Name>
+            <cbc:Value>900 mm</cbc:Value>
+            <cbc:ValueQuantity unitCode="MMT">900</cbc:ValueQuantity>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Längd</cbc:Name>
+            <cbc:Value>1200 mm</cbc:Value>
+            <cbc:ValueQuantity unitCode="MMT">1200</cbc:ValueQuantity>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Vikt per skiva</cbc:Name>
+            <cbc:Value>14,58 kg</cbc:Value>
+            <cbc:ValueQuantity unitCode="KGM">14.58</cbc:ValueQuantity>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Vikt per m²</cbc:Name>
+            <cbc:Value>9,0 kg/m²</cbc:Value>
+            <cbc:ValueQuantity unitCode="KGM">9.0</cbc:ValueQuantity>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Yta</cbc:Name>
+            <cbc:Value>2,25 m²</cbc:Value>
+            <cbc:ValueQuantity unitCode="MTK">2.25</cbc:ValueQuantity>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Kanttyp Långkant</cbc:Name>
+            <cbc:Value>Försänkt, kartongklädd</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Kanttyp Kortkant</cbc:Name>
+            <cbc:Value>Rak, skuren</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Brandklass</cbc:Name>
+            <cbc:Value>A2-s1,d0</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>CE-märkt</cbc:Name>
+            <cbc:Value>Ja</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Prestandadeklaration</cbc:Name>
+            <cbc:Value>Ja</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Produktstandard</cbc:Name>
+            <cbc:Value>EN 15283-1</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>Miljömärkning</cbc:Name>
+            <cbc:Value>Svanen</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+            <cbc:Name>EAN-kod</cbc:Name>
+            <cbc:Value>7318936580040</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:ManufacturerParty>
+            <cac:PartyName>
+                <cbc:Name>Saint-Gobain Sweden AB, Gyproc</cbc:Name>
+            </cac:PartyName>
+        </cac:ManufacturerParty>
+        <cac:Dimension>
+            <cbc:AttributeID>AAF</cbc:AttributeID>
+            <cbc:Measure unitCode="KGM">14.58</cbc:Measure>
+        </cac:Dimension>
+    </cac:Item>
+</cac:CatalogueLine>
+</Catalogue>
