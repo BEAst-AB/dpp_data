@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Providers>
+    <Services>
+        <Service prio="3" id="1" type="REST" name="BASTA" description="BASTA">https://pox9yr6w3j.execute-api.eu-north-1.amazonaws.com/dev/basta/online/catalogue</Service>
+        <Service prio="2" id="2" type="REST" name="Swedish Wood" description="Swedish Wood">https://id6euina7l.execute-api.eu-north-1.amazonaws.com/dev/swedish/wood/catalogue</Service>
+        <Service prio="1" id="3" type="FILE" name="Static XML File" description="Static XML File"/>
+    </Services>
+    <Provider id="0007:5562412592" serviceId="3" description="Saint-Gobain Sweden AB, Gyproc">https://raw.githubusercontent.com/BEAst-AB/dpp_data/refs/heads/main/productdata/gyproc/${itemId}.xml</Provider>
+    <Provider id="0007:5592096258" serviceId="2" name="AB Karl Hedin" description="AB Karl Hedin" />
+    <Provider id="0007:5565506960" serviceId="2" name="Derome Timber AB" description="Derome Timber AB" />
+    <Provider id="0007:5560990672" serviceId="2" name="Holmen Wood Products" description="Holmen Wood Products" />
+    <Provider id="0007:5560596206" serviceId="2" name="J G Anderssons Söner AB" description="J G Anderssons Söner AB" />
+    <Provider id="0007:5560238023" serviceId="2" name="Moelven Töreboda AB" description="Moelven Töreboda AB" />
+    <Provider id="0007:5562019785" serviceId="2" name="Moelven Wood AB" description="Moelven Wood AB" />
+    <Provider id="0007:7940002665" serviceId="2" name="Norra Timber" description="Norra Timber" />
+    <Provider id="0007:5561893800" serviceId="2" name="Sandåsa Timber AB" description="Sandåsa Timber AB" />
+    <Provider id="0007:5560478512" serviceId="2" name="SCA Wood AB" description="SCA Wood AB" />
+    <Provider id="0007:5560352196" serviceId="2" name="Setra Trävaror" description="Setra Trävaror" />
+    <Provider id="0007:8450013415" serviceId="2" name="Södra" description="Södra" />
+    <Provider id="0007:5568654031" serviceId="3" name="Valbo Trä" description="Valbo Trä">https://raw.githubusercontent.com/BEAst-AB/dpp_data/refs/heads/main/productdata/valbowood/${itemId}.xml</Provider>
+    <Provider id="0007:5562816172" serviceId="2" name="Varberg Timber AB" description="Varberg Timber AB" />
+    <Provider id="0007:5565138558" serviceId="2" name="Vida Wood AB" description="Vida Wood AB" />
+    <Provider id="0007:5567195697" serviceId="1" name="BASTAonline AB" description="BASTAonline AB" />
+</Providers>
