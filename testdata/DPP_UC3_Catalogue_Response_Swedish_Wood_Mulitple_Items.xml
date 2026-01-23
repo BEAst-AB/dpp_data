@@ -1,0 +1,2157 @@
+<sbdh:StandardBusinessDocument xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+                               xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+                               xmlns:sbdh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader">
+   <sbdh:StandardBusinessDocumentHeader>
+      <sbdh:HeaderVersion>1.0</sbdh:HeaderVersion>
+      <sbdh:Sender>
+         <sbdh:Identifier Authority="iso6523-actorid-upis">0007:5564395936</sbdh:Identifier>
+      </sbdh:Sender>
+      <sbdh:Receiver>
+         <sbdh:Identifier Authority="iso6523-actorid-upis">0007:5560339086</sbdh:Identifier>
+      </sbdh:Receiver>
+      <sbdh:DocumentIdentification>
+         <sbdh:Standard>urn:oasis:names:specification:ubl:schema:xsd:Catalogue-2</sbdh:Standard>
+         <sbdh:TypeVersion>3.2</sbdh:TypeVersion>
+         <sbdh:InstanceIdentifier>TestKS_20250912_1417_09</sbdh:InstanceIdentifier>
+         <sbdh:Type>Catalogue</sbdh:Type>
+         <sbdh:CreationDateAndTime>2025-09-16T11:07:29.154229695Z</sbdh:CreationDateAndTime>
+      </sbdh:DocumentIdentification>
+      <sbdh:BusinessScope>
+         <sbdh:Scope>
+            <sbdh:Type>DOCUMENTID</sbdh:Type>
+            <sbdh:InstanceIdentifier>urn:oasis:names:specification:ubl:schema:xsd:Catalogue-2::Catalogue##urn:fdc:peppol.eu:poacc:trns:catalogue:3::2.1</sbdh:InstanceIdentifier>
+            <sbdh:Identifier>busdox-docid-qns</sbdh:Identifier>
+         </sbdh:Scope>
+         <sbdh:Scope>
+            <sbdh:Type>PROCESSID</sbdh:Type>
+            <sbdh:InstanceIdentifier>urn:fdc:peppol.eu:poacc:bis:catalogue_only:3</sbdh:InstanceIdentifier>
+            <sbdh:Identifier>cenbii-procid-ubl</sbdh:Identifier>
+         </sbdh:Scope>
+         <sbdh:Scope>
+            <sbdh:Type>COUNTRY_C1</sbdh:Type>
+            <sbdh:InstanceIdentifier>SE</sbdh:InstanceIdentifier>
+         </sbdh:Scope>
+      </sbdh:BusinessScope>
+   </sbdh:StandardBusinessDocumentHeader>
+   <ubl:Catalogue xmlns:ubl="urn:oasis:names:specification:ubl:schema:xsd:Catalogue-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+                               xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+      <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue:3</cbc:CustomizationID>
+      <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_only:3</cbc:ProfileID>
+      <cbc:ID>99fdd451-87ba-589b-23fc-5173a0192583</cbc:ID>
+      <cbc:IssueDate>2025-09-16</cbc:IssueDate>
+      <cac:ValidityPeriod>
+         <cbc:StartDate>2025-09-16</cbc:StartDate>
+      </cac:ValidityPeriod>
+      <cac:ProviderParty>
+         <cbc:EndpointID schemeID="0007">5564395936</cbc:EndpointID>
+         <cac:PartyLegalEntity>
+            <cbc:RegistrationName>BEAst AB</cbc:RegistrationName>
+         </cac:PartyLegalEntity>
+      </cac:ProviderParty>
+      <cac:ReceiverParty>
+         <cbc:EndpointID schemeID="0007">5560339086</cbc:EndpointID>
+         <cac:PartyLegalEntity>
+            <cbc:RegistrationName>Skanska Sverige AB</cbc:RegistrationName>
+         </cac:PartyLegalEntity>
+      </cac:ReceiverParty>
+      <cac:CatalogueLine xmlns="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader"
+                         xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2">
+         <cbc:ID>1</cbc:ID>
+         <cac:Item>
+            <cbc:Name>BYGGREGEL C14 GRAN 45X70 3,0M</cbc:Name>
+            <cac:SellersItemIdentification>
+               <cbc:ID>7340212201417</cbc:ID>
+            </cac:SellersItemIdentification>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>01</cbc:ID>
+               <cbc:DocumentDescription>AlternateImageUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/LB/Konstruktionsvirke_C14_Gran_Obehandlad_45x70_SE00242_utan_mått.png</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>02</cbc:ID>
+               <cbc:DocumentDescription>ImageUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/BI/Konstruktionsvirke_C14_Gran_Obehandlad_45x70_SE00242_med_mått.png</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>03</cbc:ID>
+               <cbc:DocumentDescription>RenderedImageUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/FB/Konstruktionsvirke_C14_Gran_Obehandlad_45x70_SE00242_.jpg</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>04</cbc:ID>
+               <cbc:DocumentDescription>CadDrawingUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/cad/Konstruktionsvirke_C14_Gran_Obehandlad_45x70_SE00242_cad.dwg</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>05</cbc:ID>
+               <cbc:DocumentDescription>EpdGenericUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/Forms/Showlink/Itemno/SE00242/UrlType/EPD</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f1a130725d374acbb8b24055648a6c3c</cbc:ID>
+               <cbc:Name>Svenskt Trä-ID</cbc:Name>
+               <cbc:Value>SE00242</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>89492494ac4e4875921085805aaf2390</cbc:ID>
+               <cbc:Name>Produktstandard</cbc:Name>
+               <cbc:Value>SS-EN 14081- Konstruktionsvirke</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/byggprodukter/att-salja-byggprodukter/">258064c71fe74d6294cb7012236a92a9</cbc:ID>
+               <cbc:Name>Prestandadeklarerad och CE-märkt enligt Europeiska Byggproduktförordningen (CPR)</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6175d0c7ee9f462882e12ebd78fabd83</cbc:ID>
+               <cbc:Name>Träslag - svenskt namn för träslag enligt SS-EN 13556</cbc:Name>
+               <cbc:Value>Gran</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a6cb15e4620e44fabfea9a26076672a8</cbc:ID>
+               <cbc:Name>Träslag - botaniskt namn för träslag enligt SS-EN 13556</cbc:Name>
+               <cbc:Value>PCAB - Picea abies  </cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.traguiden.se/om-tra/materialet-tra/trabaserade-produkter/virkestyper-och-kvalitet/konstruktionsvirke/">74ab82fc79f840348793ffc27ef86e79</cbc:ID>
+               <cbc:Name>Hållfasthetsklass enligt SS-EN 338 (C-klasser)</cbc:Name>
+               <cbc:Value>C14</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>05df07a2fe894b0186aaf5214d05c73f</cbc:ID>
+               <cbc:Name>Torrsorterat konstruktionsvirke enligt SS-EN 14081-1</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4acdfdba1f694b7aa49dc776e35364ed</cbc:ID>
+               <cbc:Name>Sorteringsmetod enligt SS-EN 14081-1</cbc:Name>
+               <cbc:Value>Maskinell</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>593adf5572124b4496219d89da581bad</cbc:ID>
+               <cbc:Name>Profiltyp enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>Dimensionshyvlat</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ad11f75fac0140d791973a9cde982d5b</cbc:ID>
+               <cbc:Name>Ytstruktur enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>Fyra hyvlade sidor med fyra rundade hörn, radie 4 mm</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5468c214576246acbee484d541e167b7</cbc:ID>
+               <cbc:Name>Tjocklek enligt SS-EN 1309-1</cbc:Name>
+               <cbc:Value>45</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1784bef57def4caf99e765cbd50abcff</cbc:ID>
+               <cbc:Name>Bredd enligt SS-EN 1309-1</cbc:Name>
+               <cbc:Value>70</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4ca1ae8ed57e43e4b1c3b697b37c1092</cbc:ID>
+               <cbc:Name>Täckande bredd, monterad, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>70</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>c6777fe598604181880636cc82e99b55</cbc:ID>
+               <cbc:Name>Virkesåtgång per kvadratmeter enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>14,29</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1c85efaedbe84c0f8e70ba7fd9be5e20</cbc:ID>
+               <cbc:Name>Area på profil, med hänsyn till utformning, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>0,00315</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.traguiden.se/om-tra/materialet-tra/traets-egenskaper-och-kvalitet/fuktegenskaper1/tra-och-fukt/">0b8abbe27f2247d9a117c8b9ba69834e</cbc:ID>
+               <cbc:Name>Målfuktkvot enligt SS-EN 14298</cbc:Name>
+               <cbc:Value>16</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>937fdc8e2a504aa79b8ff0921c22c416</cbc:ID>
+               <cbc:Name>Hanteringsvikt per kubikmeter enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>470</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1d0ef71e978c48c2b8fb2bf994951e42</cbc:ID>
+               <cbc:Name>Hanteringsvikt per meter enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>1,48</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b2d9687db0da45daa1c56010a6a0a288</cbc:ID>
+               <cbc:Name>Brandklassificering av byggprodukter och byggelement enligt SS-EN 13501-1</cbc:Name>
+               <cbc:Value>D-s2,d0</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6ad12d8a39494c348c03a24d45fb25ac</cbc:ID>
+               <cbc:Name>Reaktion på brand utan provning enligt EC-beslut 2003/593/EC</cbc:Name>
+               <cbc:Value>D-s2,d0</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a4b695813de94ef4be5a4bbce2db8ebd</cbc:ID>
+               <cbc:Name>Beständighetsklass för trä avseende angrepp av rötsvampar enligt SS-EN 350</cbc:Name>
+               <cbc:Value>DC 4</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>0bca063b132c40b9af1869a27a86b50e</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för böjhållfasthet parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>14</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e7623da99e9f4cca89d9aa517c3ae105</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för draghållfasthet parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>7,2</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d9d97e32786e47eeb1fe2e559547a53e</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för draghållfasthet vinkelrätt mot fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>0,4</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1c11e11ed9114757a5652439fe126afe</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för tryckhållfasthet parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>16</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a1d651bf73bf45d1ac74073813debf89</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för tryckhållfasthet vinkelrätt mot fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>2</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>50fb920f30a34d9d8aa6adb4245b9757</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för skjuvhållfasthet enligt SS-EN 338</cbc:Name>
+               <cbc:Value>3</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7a13af38abbb4308b77335688355def3</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för elasticitetsmodul parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>4,7</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>90811dad405a4749ad01c6566413a29a</cbc:ID>
+               <cbc:Name>Medelvärde för elasticitetsmodul parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>7</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>dd75cf59f76949fb821690db144c03d6</cbc:ID>
+               <cbc:Name>Medelvärde för elasticitetsmodul vinkelrätt mot fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>0,23</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>34720abdefb54b6f8536c552170a71bf</cbc:ID>
+               <cbc:Name>Medelvärde för skjuvmodul enligt SS-EN 338</cbc:Name>
+               <cbc:Value>0,44</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>dc0a651a37c04aeda0c84c4befd5bd06</cbc:ID>
+               <cbc:Name>Karakteristisk densitet  enligt SS-EN 338</cbc:Name>
+               <cbc:Value>290</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e4bcf1226d934b7b8f07c34a4116902e</cbc:ID>
+               <cbc:Name>Medeldensitet enligt SS-EN 338 </cbc:Name>
+               <cbc:Value>350</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2958aff147b14a3f8d5f5260abe98d38</cbc:ID>
+               <cbc:Name>Hårdhet parallellt med fiberriktningen, enligt Brinells testmetod</cbc:Name>
+               <cbc:Value>3,2</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>22d5f4e1a5b744bf9d075e66593598e2</cbc:ID>
+               <cbc:Name>Hårdhet vinkelrätt mot fiberriktningen, enligt Brinells testmetod</cbc:Name>
+               <cbc:Value>1,2</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1fd42624e6bf4a6ba5e82cbe22525515</cbc:ID>
+               <cbc:Name>Värmeledningsförmåga parallellt med fiberiktningen enligt SS-EN ISO 10456 </cbc:Name>
+               <cbc:Value>0,24</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>0dc6f0f8600945f0a7d4672e0e4f34e0</cbc:ID>
+               <cbc:Name>Värmeledningsförmåga vinkelrätt mot fiberriktningen enligt SS-EN ISO 10456</cbc:Name>
+               <cbc:Value>0,11</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>88b0f74dd19447158476e81899d4742e</cbc:ID>
+               <cbc:Name>Värmekapacitet parallellt med fiberriktningen enligt SS-EN ISO 10456</cbc:Name>
+               <cbc:Value>1650</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>75dc61d4ff1743fc9c0af644b962ab8f</cbc:ID>
+               <cbc:Name>Värmevärde parallellt med fiberriktningen enligt SS-EN ISO 10456</cbc:Name>
+               <cbc:Value>16,9</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">b242e92751e741e098f77907403f1b99</cbc:ID>
+               <cbc:Name>Krympning, axiell riktning, i stammens längdriktning, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>0,3</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">a0d88e285f044c589e94e85db6404307</cbc:ID>
+               <cbc:Name>Krympning, radiell riktning tvärs årsringarna, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>3,6</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">a003916abb2d441bb4bb590662f3bbf0</cbc:ID>
+               <cbc:Name>Krympning, tangentiell riktning längs årsringarna, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>7,8</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">c159747d4f9b4b6a9a3017258a11f02e</cbc:ID>
+               <cbc:Name>Krympning, volymändring enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>11,7</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">367177471a0940fc912642dbfc45cbdf</cbc:ID>
+               <cbc:Name>Krympning i procent, per procentenhetsändring av fuktkvoten, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>0,26</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d16c8727c7be4f56a7890da7a289bba6</cbc:ID>
+               <cbc:Name>Leverantörens artikelnummer</cbc:Name>
+               <cbc:Value>7340212201417</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://gs1.se/produkter/identifiera/gs1-artikelnummer-gtin/">a42b6a2581f44c219bc3bd052ee89fc9</cbc:ID>
+               <cbc:Name>GTIN  (Global Trade Item Number) - Bas nivå enligt GS1 standard</cbc:Name>
+               <cbc:Value>7340212201417</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.unspsc.org/">ff3ada002ddd4961a9a7034dbc43aaea</cbc:ID>
+               <cbc:Name>UNSPSC</cbc:Name>
+               <cbc:Value>3,01036e+007</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://taxation--customs-ec-europa-eu.translate.goog/customs-4/calculation-customs-duties/customs-tariff/combined-nomenclature_en?_x_tr_sl=en&amp;_x_tr_tl=sv&amp;_x_tr_hl=sv&amp;_x_tr_pto=rq">c46698fc229f4bc6962a3cdd9acde719</cbc:ID>
+               <cbc:Name>Intrastat</cbc:Name>
+               <cbc:Value>4,40712e+007</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>adeb671a611547bab5bee7c247482ff3</cbc:ID>
+               <cbc:Name>Längd enligt SS-EN 1309-1</cbc:Name>
+               <cbc:Value>3000</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>67d964414622404ebb8b1e16c8a11aa8</cbc:ID>
+               <cbc:Name>Etim klass</cbc:Name>
+               <cbc:Value>EC012347 - Trä (rektangulärt)</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>729bdc1b400e43968bf51b535a78aaec</cbc:ID>
+               <cbc:Name>Träslag - Etim</cbc:Name>
+               <cbc:Value>Gran</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d4e262db7de843dba8ffbb24692c6aa5</cbc:ID>
+               <cbc:Name>Styrmetod/Förädlingsmetod</cbc:Name>
+               <cbc:Value>Ingen</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>74568e24750740eeb31efbd97b0ad772</cbc:ID>
+               <cbc:Name>Hyvlad</cbc:Name>
+               <cbc:Value>1</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ec9ae909b7814cf18f8e3f015c92131a</cbc:ID>
+               <cbc:Name>Tjocklek</cbc:Name>
+               <cbc:Value>45</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6a09a340220c4da98f8c132711c704a8</cbc:ID>
+               <cbc:Name>Bredd</cbc:Name>
+               <cbc:Value>70</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>094f322f756a45959fe51f013c252d73</cbc:ID>
+               <cbc:Name>Ytbearbetning</cbc:Name>
+               <cbc:Value>Hyvlad (4-sidor)</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d4200fce88ed4e8d93a6b4ffbedc9ec1</cbc:ID>
+               <cbc:Name>Antal bearbetade sidor</cbc:Name>
+               <cbc:Value>4</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>fdb24e4383ec456eadabd8c50f12d52d</cbc:ID>
+               <cbc:Name>Ytbehandling</cbc:Name>
+               <cbc:Value>Obehandlad</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>03a4c1937ec44dc8a26d9241e3304ece</cbc:ID>
+               <cbc:Name>Miljöcertifiering</cbc:Name>
+               <cbc:Value>Övrigt</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>29cfb605eb414cfd9f7d1b476516325e</cbc:ID>
+               <cbc:Name>Euroklass brand (EN 13501-01)</cbc:Name>
+               <cbc:Value>D</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e8a63a951d4f4265adff60ed51fe36de</cbc:ID>
+               <cbc:Name>Naturlig beständighetsklass</cbc:Name>
+               <cbc:Value>4</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>47d5e93d06224916810b0bc882b56425</cbc:ID>
+               <cbc:Name>Hållfasthet</cbc:Name>
+               <cbc:Value>C14</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4266b3e54555462a82e89c726d704a74</cbc:ID>
+               <cbc:Name>CE-märkt</cbc:Name>
+               <cbc:Value>1</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e00b2c6ebff44a4e97ebf9295620830b</cbc:ID>
+               <cbc:Name>Längd</cbc:Name>
+               <cbc:Value>3000</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d16c8727c7be4f56a7890da7a289bba6</cbc:ID>
+               <cbc:Name>Leverantörens artikelnummer</cbc:Name>
+               <cbc:Value>7340212201417</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>218d2aac03a540f49ec552e38b5ba6fd</cbc:ID>
+               <cbc:Name>Produktidentitet Vilmabas</cbc:Name>
+               <cbc:Value>VB1801</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3c8a2698152743f19920bef9870402fe</cbc:ID>
+               <cbc:Name>Leverantörs benämning rad 1</cbc:Name>
+               <cbc:Value>BYGGREGEL C14 GRAN 45X70 3,0M</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f1caacdc9a3c449793c58d18b67ba7ee</cbc:ID>
+               <cbc:Name>Primärförpackningens enhet</cbc:Name>
+               <cbc:Value>ST</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>689dc17b248341cdba3316b7508dc38d</cbc:ID>
+               <cbc:Name>Primärförpackningens innehåll</cbc:Name>
+               <cbc:Value>3</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>8ecee69a646f48e8ba516424563c31dd</cbc:ID>
+               <cbc:Name>Enhet för primärförpackningens innehåll</cbc:Name>
+               <cbc:Value>M</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1fe862f971e045cdb8eed729eafdf223</cbc:ID>
+               <cbc:Name>Primärförpackningens GTIN</cbc:Name>
+               <cbc:Value>7340212201417</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>91760d8506e24ba8b9c9c8d62e7ffa36</cbc:ID>
+               <cbc:Name>Primärförpackningens längd/djup i mm</cbc:Name>
+               <cbc:Value>3000</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1d332d4dc8924d22890c823f98776fa1</cbc:ID>
+               <cbc:Name>Nettovikt primärförpackning</cbc:Name>
+               <cbc:Value>5,1</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>14d28e02a2cc47cdb9b1dc40967c5bd8</cbc:ID>
+               <cbc:Name>BK04 Branschstatistik</cbc:Name>
+               <cbc:Value>02003</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>8843ba12259f46adad0726acacfd3f09</cbc:ID>
+               <cbc:Name>Finns EPD</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3e822e417f034719b0b1677ea535dd9a</cbc:ID>
+               <cbc:Name>Basta BETA</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a6d49a19cdca4961acc93c2e7e0b32d8</cbc:ID>
+               <cbc:Name>Bastaregistrerad</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7abbdfd6efc248b0a942750aac80bac9</cbc:ID>
+               <cbc:Name>EU Ecolabel</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2da330c8fe894447bda7eb76b09d65bf</cbc:ID>
+               <cbc:Name>Svanen-märkt</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>34241cd2a61d4edda5a147710dbf1d97</cbc:ID>
+               <cbc:Name>Varumärke</cbc:Name>
+               <cbc:Value>HOLMEN </cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bedf5ff68edd47c39530dd3012cbc343</cbc:ID>
+               <cbc:Name>Kod lager/beställningsvara eller tillverkning</cbc:Name>
+               <cbc:Value>Lagervara</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>524b45f686744b61a78f08b9c9b3cdcb</cbc:ID>
+               <cbc:Name>Artikelns registreringsdatum hos leverantör</cbc:Name>
+               <cbc:Value>2024-11-27</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://taxation--customs-ec-europa-eu.translate.goog/customs-4/calculation-customs-duties/customs-tariff/combined-nomenclature_en?_x_tr_sl=en&amp;_x_tr_tl=sv&amp;_x_tr_hl=sv&amp;_x_tr_pto=rq">c46698fc229f4bc6962a3cdd9acde719</cbc:ID>
+               <cbc:Name>Intrastat</cbc:Name>
+               <cbc:Value>4,40712e+007</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f1a130725d374acbb8b24055648a6c3c</cbc:ID>
+               <cbc:Name>Svenskt Trä-ID</cbc:Name>
+               <cbc:Value>SE00242</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/klimatdatabas/">bb545d60f3c8439294cf89a61e088715</cbc:ID>
+               <cbc:Name>Boverkets Resurs-ID</cbc:Name>
+               <cbc:Value>6000000192</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/om-klimatdatabas/">73ec5ed994c7416d8658401bc2d7a818</cbc:ID>
+               <cbc:Name>Boverket - Klimatpåverkan GWP-GHG, konservativt värde (A1-A3, per kg produkt)</cbc:Name>
+               <cbc:Value>0,0919</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>92a11c9dfb6b4f07b5da43371ed87bc4</cbc:ID>
+               <cbc:Name>Boverket - Omräkningsfaktor</cbc:Name>
+               <cbc:Value>455</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/om-klimatdatabas/">b3637388a8c74edea3050f730ff7b9cd</cbc:ID>
+               <cbc:Name>Boverket - Klimatpåverkan GWP-GHG, konservativt värde ( A1-A3, per m³ produkt)</cbc:Name>
+               <cbc:Value>41,8</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/om-klimatdatabas/">b178ce79e0074d3180d34bbf129028b7</cbc:ID>
+               <cbc:Name>Boverket - Teknisk livslängd</cbc:Name>
+               <cbc:Value>&gt;50</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ab48e9f99d0549d49de4174c329de4af</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - registreringsnummer</cbc:Name>
+               <cbc:Value>S-P-02657</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="GWP-GHG (per kg, A1-A3)">0ef8add5d430456a818824f68a4a7726</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - Klimatpåverkan GWP-GHG (A1-A3, per kg produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0605</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cc71108dca7545e0abfd315f49e2f65d</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - Omräkningsfaktor  enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>489</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5e003a861f8e472ab8f6e142a9da8432</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - Klimatpåverkan GWP-GHG ( A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>29,6</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>8ce654c31aa446849db3f0b2a1cd9298</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - total (GWP-total) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>-743</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2c894794995242b29b574174364d963d</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - fossila bränslen (GWP-fossil) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>29,58</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5877cf8510054a5886a4974faf52e4bf</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - biogen (GWP-biogenic) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>-773</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>801feb4f88d645d1a2bb86daa9647beb</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - markanvändning och förändrad markanvändning (GWP-luluc) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,271</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b4c1bbc4fc344862a23a7e059d026233</cbc:ID>
+               <cbc:Name>Svenskt Trä - Utarmningspotential för det stratosfäriska ozonskiktet (ODP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8,9e-006</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>53a5adbb63754d458769e26509ecea91</cbc:ID>
+               <cbc:Name>Svenskt Trä - Försurningspotential, ackumulerad överskridning (AP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,276</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5607d4cb69ef49bbb0e97ad5128600b6</cbc:ID>
+               <cbc:Name>Svenskt Trä - Eutrofieringspotential, del av näringsämnen som når sötvattenslutförvaring (EP-freshwater) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,00375</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b9de238bf0fd4a4b80f7c9c697c4c043</cbc:ID>
+               <cbc:Name>Svenskt Trä - Eutrofieringspotential, del av näringsämnen som når saltvattenslutförvaring (EP-marine) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0887</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a1e7639690734e93a19f12b4ef4aa3b4</cbc:ID>
+               <cbc:Name>Svenskt Trä - Eutrofieringspotetial, ackumulerat överskridande (EP-terrestrial) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,97</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b0ff11b261a843c4af3afb89596f20ca</cbc:ID>
+               <cbc:Name>Svenskt Trä - Bildningspotential av troposfäriskt ozon (POCP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,296</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>edb1923ed45d4162b8ee62bcca9de2f2</cbc:ID>
+               <cbc:Name>Svenskt Trä - Abiotisk utarmningspotential för icke-fossila resurser - mineraler och metaller (ADP-minerals &amp; metals) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,00019</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cf03de6a1e57453189ba500ab81d37f6</cbc:ID>
+               <cbc:Name>Svenskt Trä - Abiotisk utarmningspotential för fossila resurser (ADP-fossil) (A1-A3, per m³ produkt) enligt SS-EN15804</cbc:Name>
+               <cbc:Value>866</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>224cb738826d4c128ed433bccb0c0e3a</cbc:ID>
+               <cbc:Name>Svenskt Trä - Vattenanvändning, deprivationspotential, deprivation-vägd vattenförbrukning (WDP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8,05</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7abefe48f7a64540be279b19ddc5959d</cbc:ID>
+               <cbc:Name>Svenskt Trä - Förnybara primära energiresurser som används som energikälla (PERE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>252</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5c0d6f7f1bf6461aa9ef871eba6622fb</cbc:ID>
+               <cbc:Name>Svenskt Trä - Förnybara primära energiresurser som används som råmaterial (PREM) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8100</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1c603ede001747739fbaf11028d5f281</cbc:ID>
+               <cbc:Name>Svenskt Trä - Användning av förnybara primära  energiresurser - total (PERT) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8350</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>100dbf00926945719d47dc89f9915ad6</cbc:ID>
+               <cbc:Name>Svenskt Trä - Icke-förnybara primära energiresurser som används som energikälla (PENRE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>900</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1779dfe4b2a14521943968793aa3633b</cbc:ID>
+               <cbc:Name>Svenskt Trä - Icke-förnybara primära energiresurser som används som råmaterial (PENRM) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>77170fcd8af34e9183880c160b39dee8</cbc:ID>
+               <cbc:Name>Svenskt Trä - Användning av icke-förnybara energiresurser-total (PENRT) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>900</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a986ae2f52674286894f1ef7dae72b5e</cbc:ID>
+               <cbc:Name>Svenskt Trä - Sekundära material (SM) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>10aca107548444d2979b34102d918136</cbc:ID>
+               <cbc:Name>Svenskt Trä - Förnybara sekundära bränslen (RSF) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>66d6989c40704f359576e6a423d9bd85</cbc:ID>
+               <cbc:Name>Svenskt Trä - Icke-förnybara sekundära bränslen (NRSF) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2c75bb82814c4db6a50bd33113d95724</cbc:ID>
+               <cbc:Name>Svenskt Trä - Nettoanvändning av sötvatten (FW) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0298</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a13b887512aa4f4b9e26423102dafbf0</cbc:ID>
+               <cbc:Name>Svenskt Trä - Farligt avfall (HW) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0017</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4681379549f04f67bce3eb39136512a4</cbc:ID>
+               <cbc:Name>Svenskt Trä - Ofarligt avfall (NHW) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>11,5</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b9c4294cf3244ea1bbfd001720a45623</cbc:ID>
+               <cbc:Name>Svenskt Trä - Radioaktivt avfall (RW) (A1-A3, per m³ produkt) enligt SS-EN 15804)</cbc:Name>
+               <cbc:Value>0,00884</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7529ce0862784dbb9970b3034fff543e</cbc:ID>
+               <cbc:Name>Svenskt Trä - Komponenter för återanvändning (CR) (A1-A3, per m³ produkt) enligt SS-EN15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6a16b7c47fe94317a7febf3f7e831612</cbc:ID>
+               <cbc:Name>Svenskt Trä - Material för materialåtervinning (MR) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>2,78</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bb8daef065f648dda243ba30031b685a</cbc:ID>
+               <cbc:Name>Svenskt Trä - Material för energiåtervinning (MER) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>1,24</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f2fcd2f34c5f45cf99c7ff7a32a99afd</cbc:ID>
+               <cbc:Name>Svenskt Trä - Exporterad elektrisk energi (EEE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>25ba10082a274ff99f589b121e355edc</cbc:ID>
+               <cbc:Name>Svenskt Trä - Exporterad värmeenergi (ETE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>56,3</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>45d1e4b87c02411db947791017cb3d01</cbc:ID>
+               <cbc:Name>Svenskt Trä - Biogent kolinnehåll i produkten (per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>211</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>843d6364409a4e3ba78cc24a1cea5982</cbc:ID>
+               <cbc:Name>Svenskt Trä - Biogent kolinnehåll i förpackning (per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,7</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.kemi.se/lagar-och-regler/lagstiftningar-inom-kemikalieomradet/eu-gemensam-lagstiftning/reach-forordningen/kort-om-reach-forordningen">7913c781fe8b424584e6e046a8e1af72</cbc:ID>
+               <cbc:Name>Svenskt Trä - Innehåll av farliga ämnen enligt REACH Kandidatförteckning</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>28c2a3c20fae4a1c99c3d4de148d907a</cbc:ID>
+               <cbc:Name>VilmaBas-id</cbc:Name>
+               <cbc:Value>VB1801</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>318579ddc3eb44a3b014d8671f8aa120</cbc:ID>
+               <cbc:Name>Varugrupp BK04</cbc:Name>
+               <cbc:Value>02109 - Hållfasthetsklass C14</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5e64a719bfd244aebf4f8b461387e823</cbc:ID>
+               <cbc:Name>Namn enligt Trägruppen</cbc:Name>
+               <cbc:Value>Konstruktionsvirke C14</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b5813e1f37b148a3bac0f810bf9b2f8a</cbc:ID>
+               <cbc:Name>Tjocklek</cbc:Name>
+               <cbc:Value>45</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>eb9e3299975e4e5a82af1f7fcf154e13</cbc:ID>
+               <cbc:Name>Total bredd</cbc:Name>
+               <cbc:Value>70</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b7d210e163304225b089748aa54ce6f0</cbc:ID>
+               <cbc:Name>Täckande bredd</cbc:Name>
+               <cbc:Value>70</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>40fe4d31cd8745448327add3dd6e4ea6</cbc:ID>
+               <cbc:Name>Träslag - VilmaBas</cbc:Name>
+               <cbc:Value>Gran</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>55ab61bb41ab43b88356414518f11111</cbc:ID>
+               <cbc:Name>Hållfasthetsklass</cbc:Name>
+               <cbc:Value>C14-T0*</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5c8db52f694943ae9a8151e526c151ad</cbc:ID>
+               <cbc:Name>Hyvelprofil</cbc:Name>
+               <cbc:Value>Dimensionshyvlat</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ac0ae538bb874c75b07c266b896852d6</cbc:ID>
+               <cbc:Name>Ytskikt</cbc:Name>
+               <cbc:Value>Fyra hyvlade sidor med fyra rundade hörn, radie 4 mm</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>563aa64904cc4c40bcc5e63ba4c8253d</cbc:ID>
+               <cbc:Name>Efterbehandling</cbc:Name>
+               <cbc:Value>Obehandlad</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>20e6393d43304d5e9dcef6af1a52a4ff</cbc:ID>
+               <cbc:Name>Målfuktkvot</cbc:Name>
+               <cbc:Value>16</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>87dc48d4210f40aca9b944e42a70190a</cbc:ID>
+               <cbc:Name>Prestandadeklaration</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>30a0388dc27a432cbd82f3d43d63b38b</cbc:ID>
+               <cbc:Name>CE märkning på förpackning</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cf7c8d53f77a4545acd540eda79ad766</cbc:ID>
+               <cbc:Name>CE-märkning på produkten</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f51aa55692344594975fc5b998d7a658</cbc:ID>
+               <cbc:Name>Area på profil</cbc:Name>
+               <cbc:Value>0,00315</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3d9373e915904aa0b8a0112ec61bee86</cbc:ID>
+               <cbc:Name>Vikt per meter</cbc:Name>
+               <cbc:Value>1,449</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bb4464ab438341d5a7fce867b25aeb47</cbc:ID>
+               <cbc:Name>Vikt per m³</cbc:Name>
+               <cbc:Value>460</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+         </cac:Item>
+      </cac:CatalogueLine>
+      <cac:CatalogueLine xmlns="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader"
+                         xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2">
+         <cbc:ID>2</cbc:ID>
+         <cac:Item>
+            <cbc:Name>Konstruktionsvirke C24M 45x120</cbc:Name>
+            <cac:SellersItemIdentification>
+               <cbc:ID>1045120240001</cbc:ID>
+            </cac:SellersItemIdentification>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>01</cbc:ID>
+               <cbc:DocumentDescription>AlternateImageUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/LB/Konstruktionsvirke_C24_Gran_Obehandlad_45x120_SE00286_utan_mått.png</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>02</cbc:ID>
+               <cbc:DocumentDescription>ImageUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/BI/Konstruktionsvirke_C24_Gran_Obehandlad_45x120_SE00286_med_mått.png</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>03</cbc:ID>
+               <cbc:DocumentDescription>RenderedImageUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/FB/Konstruktionsvirke_C24_Gran_Obehandlad_45x120_SE00286_.jpg</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>04</cbc:ID>
+               <cbc:DocumentDescription>CadDrawingUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/media/cad/Konstruktionsvirke_C24_Gran_Obehandlad_45x120_SE00286_cad.dwg</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>05</cbc:ID>
+               <cbc:DocumentDescription>EpdGenericUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/Forms/Showlink/Itemno/SE00286/UrlType/EPD</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:ItemSpecificationDocumentReference>
+               <cbc:ID>06</cbc:ID>
+               <cbc:DocumentDescription>EpdSupplierUrl</cbc:DocumentDescription>
+               <cac:Attachment>
+                  <cac:ExternalReference>
+                     <cbc:URI>https://traprodukter.se/Forms/Showlink/Itemno/105000052/UrlType/EPD1</cbc:URI>
+                  </cac:ExternalReference>
+               </cac:Attachment>
+            </cac:ItemSpecificationDocumentReference>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f1a130725d374acbb8b24055648a6c3c</cbc:ID>
+               <cbc:Name>Svenskt Trä-ID</cbc:Name>
+               <cbc:Value>SE00286</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>89492494ac4e4875921085805aaf2390</cbc:ID>
+               <cbc:Name>Produktstandard</cbc:Name>
+               <cbc:Value>SS-EN 14081- Konstruktionsvirke</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/byggprodukter/att-salja-byggprodukter/">258064c71fe74d6294cb7012236a92a9</cbc:ID>
+               <cbc:Name>Prestandadeklarerad och CE-märkt enligt Europeiska Byggproduktförordningen (CPR)</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6175d0c7ee9f462882e12ebd78fabd83</cbc:ID>
+               <cbc:Name>Träslag - svenskt namn för träslag enligt SS-EN 13556</cbc:Name>
+               <cbc:Value>Gran</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a6cb15e4620e44fabfea9a26076672a8</cbc:ID>
+               <cbc:Name>Träslag - botaniskt namn för träslag enligt SS-EN 13556</cbc:Name>
+               <cbc:Value>PCAB - Picea abies  </cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.traguiden.se/om-tra/materialet-tra/trabaserade-produkter/virkestyper-och-kvalitet/konstruktionsvirke/">74ab82fc79f840348793ffc27ef86e79</cbc:ID>
+               <cbc:Name>Hållfasthetsklass enligt SS-EN 338 (C-klasser)</cbc:Name>
+               <cbc:Value>C24</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>05df07a2fe894b0186aaf5214d05c73f</cbc:ID>
+               <cbc:Name>Torrsorterat konstruktionsvirke enligt SS-EN 14081-1</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4acdfdba1f694b7aa49dc776e35364ed</cbc:ID>
+               <cbc:Name>Sorteringsmetod enligt SS-EN 14081-1</cbc:Name>
+               <cbc:Value>Maskinell</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>593adf5572124b4496219d89da581bad</cbc:ID>
+               <cbc:Name>Profiltyp enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>Dimensionshyvlat</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ad11f75fac0140d791973a9cde982d5b</cbc:ID>
+               <cbc:Name>Ytstruktur enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>Fyra hyvlade sidor med fyra rundade hörn, radie 4 mm</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5468c214576246acbee484d541e167b7</cbc:ID>
+               <cbc:Name>Tjocklek enligt SS-EN 1309-1</cbc:Name>
+               <cbc:Value>45</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1784bef57def4caf99e765cbd50abcff</cbc:ID>
+               <cbc:Name>Bredd enligt SS-EN 1309-1</cbc:Name>
+               <cbc:Value>120</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4ca1ae8ed57e43e4b1c3b697b37c1092</cbc:ID>
+               <cbc:Name>Täckande bredd, monterad, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>120</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>c6777fe598604181880636cc82e99b55</cbc:ID>
+               <cbc:Name>Virkesåtgång per kvadratmeter enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>8,33</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1c85efaedbe84c0f8e70ba7fd9be5e20</cbc:ID>
+               <cbc:Name>Area på profil, med hänsyn till utformning, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>0,0054</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.traguiden.se/om-tra/materialet-tra/traets-egenskaper-och-kvalitet/fuktegenskaper1/tra-och-fukt/">0b8abbe27f2247d9a117c8b9ba69834e</cbc:ID>
+               <cbc:Name>Målfuktkvot enligt SS-EN 14298</cbc:Name>
+               <cbc:Value>16</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>937fdc8e2a504aa79b8ff0921c22c416</cbc:ID>
+               <cbc:Name>Hanteringsvikt per kubikmeter enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>470</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1d0ef71e978c48c2b8fb2bf994951e42</cbc:ID>
+               <cbc:Name>Hanteringsvikt per meter enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>2,54</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b2d9687db0da45daa1c56010a6a0a288</cbc:ID>
+               <cbc:Name>Brandklassificering av byggprodukter och byggelement enligt SS-EN 13501-1</cbc:Name>
+               <cbc:Value>D-s2,d0</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6ad12d8a39494c348c03a24d45fb25ac</cbc:ID>
+               <cbc:Name>Reaktion på brand utan provning enligt EC-beslut 2003/593/EC</cbc:Name>
+               <cbc:Value>D-s2,d0</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a4b695813de94ef4be5a4bbce2db8ebd</cbc:ID>
+               <cbc:Name>Beständighetsklass för trä avseende angrepp av rötsvampar enligt SS-EN 350</cbc:Name>
+               <cbc:Value>DC 4</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>0bca063b132c40b9af1869a27a86b50e</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för böjhållfasthet parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>24</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e7623da99e9f4cca89d9aa517c3ae105</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för draghållfasthet parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>14,5</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d9d97e32786e47eeb1fe2e559547a53e</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för draghållfasthet vinkelrätt mot fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>0,4</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1c11e11ed9114757a5652439fe126afe</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för tryckhållfasthet parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>21</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a1d651bf73bf45d1ac74073813debf89</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för tryckhållfasthet vinkelrätt mot fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>2,5</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>50fb920f30a34d9d8aa6adb4245b9757</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för skjuvhållfasthet enligt SS-EN 338</cbc:Name>
+               <cbc:Value>4</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7a13af38abbb4308b77335688355def3</cbc:ID>
+               <cbc:Name>Karakteristiskt värde för elasticitetsmodul parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>7,4</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>90811dad405a4749ad01c6566413a29a</cbc:ID>
+               <cbc:Name>Medelvärde för elasticitetsmodul parallellt med fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>11</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>dd75cf59f76949fb821690db144c03d6</cbc:ID>
+               <cbc:Name>Medelvärde för elasticitetsmodul vinkelrätt mot fibrerna enligt SS-EN 338</cbc:Name>
+               <cbc:Value>0,37</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>34720abdefb54b6f8536c552170a71bf</cbc:ID>
+               <cbc:Name>Medelvärde för skjuvmodul enligt SS-EN 338</cbc:Name>
+               <cbc:Value>0,69</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>dc0a651a37c04aeda0c84c4befd5bd06</cbc:ID>
+               <cbc:Name>Karakteristisk densitet  enligt SS-EN 338</cbc:Name>
+               <cbc:Value>350</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e4bcf1226d934b7b8f07c34a4116902e</cbc:ID>
+               <cbc:Name>Medeldensitet enligt SS-EN 338 </cbc:Name>
+               <cbc:Value>420</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2958aff147b14a3f8d5f5260abe98d38</cbc:ID>
+               <cbc:Name>Hårdhet parallellt med fiberriktningen, enligt Brinells testmetod</cbc:Name>
+               <cbc:Value>3,2</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>22d5f4e1a5b744bf9d075e66593598e2</cbc:ID>
+               <cbc:Name>Hårdhet vinkelrätt mot fiberriktningen, enligt Brinells testmetod</cbc:Name>
+               <cbc:Value>1,2</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1fd42624e6bf4a6ba5e82cbe22525515</cbc:ID>
+               <cbc:Name>Värmeledningsförmåga parallellt med fiberiktningen enligt SS-EN ISO 10456 </cbc:Name>
+               <cbc:Value>0,24</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>0dc6f0f8600945f0a7d4672e0e4f34e0</cbc:ID>
+               <cbc:Name>Värmeledningsförmåga vinkelrätt mot fiberriktningen enligt SS-EN ISO 10456</cbc:Name>
+               <cbc:Value>0,11</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>88b0f74dd19447158476e81899d4742e</cbc:ID>
+               <cbc:Name>Värmekapacitet parallellt med fiberriktningen enligt SS-EN ISO 10456</cbc:Name>
+               <cbc:Value>1650</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>75dc61d4ff1743fc9c0af644b962ab8f</cbc:ID>
+               <cbc:Name>Värmevärde parallellt med fiberriktningen enligt SS-EN ISO 10456</cbc:Name>
+               <cbc:Value>16,9</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">b242e92751e741e098f77907403f1b99</cbc:ID>
+               <cbc:Name>Krympning, axiell riktning, i stammens längdriktning, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>0,3</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">a0d88e285f044c589e94e85db6404307</cbc:ID>
+               <cbc:Name>Krympning, radiell riktning tvärs årsringarna, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>3,6</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">a003916abb2d441bb4bb590662f3bbf0</cbc:ID>
+               <cbc:Name>Krympning, tangentiell riktning längs årsringarna, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>7,8</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">c159747d4f9b4b6a9a3017258a11f02e</cbc:ID>
+               <cbc:Name>Krympning, volymändring enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>11,7</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.svenskttra.se/trafakta/allmant-om-tra/tra-och-fukt/traets-fuktrorelser/">367177471a0940fc912642dbfc45cbdf</cbc:ID>
+               <cbc:Name>Krympning i procent, per procentenhetsändring av fuktkvoten, enligt Svenskt Trä specifikation</cbc:Name>
+               <cbc:Value>0,26</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d16c8727c7be4f56a7890da7a289bba6</cbc:ID>
+               <cbc:Name>Leverantörens artikelnummer</cbc:Name>
+               <cbc:Value>1045120240001</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://gs1.se/produkter/identifiera/gs1-artikelnummer-gtin/">a42b6a2581f44c219bc3bd052ee89fc9</cbc:ID>
+               <cbc:Name>GTIN  (Global Trade Item Number) - Bas nivå enligt GS1 standard</cbc:Name>
+               <cbc:Value>7340048011044</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.unspsc.org/">ff3ada002ddd4961a9a7034dbc43aaea</cbc:ID>
+               <cbc:Name>UNSPSC</cbc:Name>
+               <cbc:Value>7,31115e+007</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://taxation--customs-ec-europa-eu.translate.goog/customs-4/calculation-customs-duties/customs-tariff/combined-nomenclature_en?_x_tr_sl=en&amp;_x_tr_tl=sv&amp;_x_tr_hl=sv&amp;_x_tr_pto=rq">c46698fc229f4bc6962a3cdd9acde719</cbc:ID>
+               <cbc:Name>Intrastat</cbc:Name>
+               <cbc:Value>4,40712e+007</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>adeb671a611547bab5bee7c247482ff3</cbc:ID>
+               <cbc:Name>Längd enligt SS-EN 1309-1</cbc:Name>
+               <cbc:Value>1000</cbc:Value>
+               <cbc:ValueQualifier>Tekniska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>67d964414622404ebb8b1e16c8a11aa8</cbc:ID>
+               <cbc:Name>Etim klass</cbc:Name>
+               <cbc:Value>EC012347 - Trä (rektangulärt)</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>729bdc1b400e43968bf51b535a78aaec</cbc:ID>
+               <cbc:Name>Träslag - Etim</cbc:Name>
+               <cbc:Value>Gran</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d4e262db7de843dba8ffbb24692c6aa5</cbc:ID>
+               <cbc:Name>Styrmetod/Förädlingsmetod</cbc:Name>
+               <cbc:Value>Ingen</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ec9ae909b7814cf18f8e3f015c92131a</cbc:ID>
+               <cbc:Name>Tjocklek</cbc:Name>
+               <cbc:Value>45</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6a09a340220c4da98f8c132711c704a8</cbc:ID>
+               <cbc:Name>Bredd</cbc:Name>
+               <cbc:Value>120</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>094f322f756a45959fe51f013c252d73</cbc:ID>
+               <cbc:Name>Ytbearbetning</cbc:Name>
+               <cbc:Value>Hyvlad (4-sidor)</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d4200fce88ed4e8d93a6b4ffbedc9ec1</cbc:ID>
+               <cbc:Name>Antal bearbetade sidor</cbc:Name>
+               <cbc:Value>4</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>fdb24e4383ec456eadabd8c50f12d52d</cbc:ID>
+               <cbc:Name>Ytbehandling</cbc:Name>
+               <cbc:Value>Obehandlad</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>03a4c1937ec44dc8a26d9241e3304ece</cbc:ID>
+               <cbc:Name>Miljöcertifiering</cbc:Name>
+               <cbc:Value>Övrigt</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>29cfb605eb414cfd9f7d1b476516325e</cbc:ID>
+               <cbc:Name>Euroklass brand (EN 13501-01)</cbc:Name>
+               <cbc:Value>D</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e8a63a951d4f4265adff60ed51fe36de</cbc:ID>
+               <cbc:Name>Naturlig beständighetsklass</cbc:Name>
+               <cbc:Value>4</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>47d5e93d06224916810b0bc882b56425</cbc:ID>
+               <cbc:Name>Hållfasthet</cbc:Name>
+               <cbc:Value>C24</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4266b3e54555462a82e89c726d704a74</cbc:ID>
+               <cbc:Name>CE-märkt</cbc:Name>
+               <cbc:Value>1</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e00b2c6ebff44a4e97ebf9295620830b</cbc:ID>
+               <cbc:Name>Längd</cbc:Name>
+               <cbc:Value>1000</cbc:Value>
+               <cbc:ValueQualifier>Etim</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d16c8727c7be4f56a7890da7a289bba6</cbc:ID>
+               <cbc:Name>Leverantörens artikelnummer</cbc:Name>
+               <cbc:Value>1045120240001</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>218d2aac03a540f49ec552e38b5ba6fd</cbc:ID>
+               <cbc:Name>Produktidentitet Vilmabas</cbc:Name>
+               <cbc:Value>VB1972</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3c8a2698152743f19920bef9870402fe</cbc:ID>
+               <cbc:Name>Leverantörs benämning rad 1</cbc:Name>
+               <cbc:Value>Konstruktionsvirke C24M 45x12</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2b09a397f1e343db9d7f020c7d758b2f</cbc:ID>
+               <cbc:Name>Leverantörs benämning rad 2</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f1caacdc9a3c449793c58d18b67ba7ee</cbc:ID>
+               <cbc:Name>Primärförpackningens enhet</cbc:Name>
+               <cbc:Value>M</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>689dc17b248341cdba3316b7508dc38d</cbc:ID>
+               <cbc:Name>Primärförpackningens innehåll</cbc:Name>
+               <cbc:Value>1</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>8ecee69a646f48e8ba516424563c31dd</cbc:ID>
+               <cbc:Name>Enhet för primärförpackningens innehåll</cbc:Name>
+               <cbc:Value>M</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1fe862f971e045cdb8eed729eafdf223</cbc:ID>
+               <cbc:Name>Primärförpackningens GTIN</cbc:Name>
+               <cbc:Value>7340048011044</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>91760d8506e24ba8b9c9c8d62e7ffa36</cbc:ID>
+               <cbc:Name>Primärförpackningens längd/djup i mm</cbc:Name>
+               <cbc:Value>1000</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1d332d4dc8924d22890c823f98776fa1</cbc:ID>
+               <cbc:Name>Nettovikt primärförpackning</cbc:Name>
+               <cbc:Value>2,357</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>8843ba12259f46adad0726acacfd3f09</cbc:ID>
+               <cbc:Name>Finns EPD</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3e822e417f034719b0b1677ea535dd9a</cbc:ID>
+               <cbc:Name>Basta BETA</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a6d49a19cdca4961acc93c2e7e0b32d8</cbc:ID>
+               <cbc:Name>Bastaregistrerad</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7abbdfd6efc248b0a942750aac80bac9</cbc:ID>
+               <cbc:Name>EU Ecolabel</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2da330c8fe894447bda7eb76b09d65bf</cbc:ID>
+               <cbc:Name>Svanen-märkt</cbc:Name>
+               <cbc:Value>Nej</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>34241cd2a61d4edda5a147710dbf1d97</cbc:ID>
+               <cbc:Name>Varumärke</cbc:Name>
+               <cbc:Value>DEROME</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bedf5ff68edd47c39530dd3012cbc343</cbc:ID>
+               <cbc:Name>Kod lager/beställningsvara eller tillverkning</cbc:Name>
+               <cbc:Value>Beställningsvara</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>524b45f686744b61a78f08b9c9b3cdcb</cbc:ID>
+               <cbc:Name>Artikelns registreringsdatum hos leverantör</cbc:Name>
+               <cbc:Value>2020-09-15</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://taxation--customs-ec-europa-eu.translate.goog/customs-4/calculation-customs-duties/customs-tariff/combined-nomenclature_en?_x_tr_sl=en&amp;_x_tr_tl=sv&amp;_x_tr_hl=sv&amp;_x_tr_pto=rq">c46698fc229f4bc6962a3cdd9acde719</cbc:ID>
+               <cbc:Name>Intrastat</cbc:Name>
+               <cbc:Value>4,40712e+007</cbc:Value>
+               <cbc:ValueQualifier>Vilma</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://se.fsc.org/se-sv/regler/sparbarhetsstandarder">4051065c8a2d4223afd05209e7a90b31</cbc:ID>
+               <cbc:Name>FSC - Spårbarhetscertifierad</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://pefc.se/vara-standarder/sparbarhet-och-varumarke">23135002a27544c69189fcb274e68832</cbc:ID>
+               <cbc:Name>PEFC - Spårbarhetscertifierad</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>0b112d18efbe4fb4bb2ecf787d232521</cbc:ID>
+               <cbc:Name>Företagsspecifik EPD - registreringsnummer</cbc:Name>
+               <cbc:Value>NEPD-6372-5631-EN</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5ac90fcd06274a4c9180922d0ad08c41</cbc:ID>
+               <cbc:Name>Klimatpåverkan GWP-GHG (A1-A3, per kg produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0681</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>402e0546f4954c34a78d206721f1aa9e</cbc:ID>
+               <cbc:Name>Omräkningsfaktor GWP-GHG enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>467</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ca6bfca4014b43fb9d597dc274ca181e</cbc:ID>
+               <cbc:Name>Klimatpåverkan GWP-GHG (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>31,8</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>712a2d26d5c14916abadf4ff957d4861</cbc:ID>
+               <cbc:Name>Global uppvärmningspotential - total (GWP-total) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>-706</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3109fb6290d547deb54bb727210a2470</cbc:ID>
+               <cbc:Name>Global uppvärmningspotential - fossila bränslen (GWP-fossil) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>31,7</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>224fadd16a2548489c3fb0a729962618</cbc:ID>
+               <cbc:Name>Global uppvärmningspotential - markanvändning och förändrad markanvändning (GWP-luluc) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,284</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>dabdb1cd578e445d8fb0053629c8764d</cbc:ID>
+               <cbc:Name>Global uppvärmningspotential - biogen (GWP-biogenic) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>-738</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1e37beec9d15436d8ae6098a92cf6da4</cbc:ID>
+               <cbc:Name>Global uppvärmingspotential GWP-GHG ( A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>31,8</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>c8cf833ba10f4563b8f3f66ba12e74e5</cbc:ID>
+               <cbc:Name>Utarmningspotential för det stratosfäriska ozonskiktet (ODP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>4,03e-007</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a599e58ccc2042c0b000b26fd0eb62ad</cbc:ID>
+               <cbc:Name>Försurningspotential, ackumulerad överskridning (AP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,368</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>71eec373c8fb40d0a583c75ceef5db08</cbc:ID>
+               <cbc:Name>Eutrofieringspotential, del av näringsämnen som når sötvattenslutförvaring (EP-freshwater) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,00177</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>233fcbcc0ffa430d88aeeee2ada2e9b1</cbc:ID>
+               <cbc:Name>Eutrofieringspotential, del av näringsämnen som når saltvattenslutförvaring (EP-marine) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,174</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>90ca0d850f6a46d9b4b2556fe9655fc4</cbc:ID>
+               <cbc:Name>Eutrofieringspotetial, ackumulerat överskridande (EP-terrestrial) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>1,66</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>41456e7747464280a26561b27656e832</cbc:ID>
+               <cbc:Name>Eutrofieringspotential (EP) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0812</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2fa47cfb7d1d4120be7ebd787ccc535f</cbc:ID>
+               <cbc:Name>Bildningspotential av troposfäriskt ozon (POCP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,331</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3d4b333773e74886aa77ad76b2ef79d3</cbc:ID>
+               <cbc:Name>Abiotisk utarmningspotential för icke-fossila resurser - mineraler och metaller (ADP-minerals &amp; metals) (ADPM)(A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>2,19e-005</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2e47c46241664dad88e0ac58f0baddc8</cbc:ID>
+               <cbc:Name>Abiotisk utarmningspotential för fossila resurser (ADP-fossil) (ADPE) (A1-A3, per m³ produkt) enligt SS-EN15804</cbc:Name>
+               <cbc:Value>454</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2d1a1d2b695f48f9a7f576f3b0f124c9</cbc:ID>
+               <cbc:Name>Vattenanvändning, deprivationspotential, deprivation-vägd vattenförbrukning (WDP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>291</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a9b4735cb48d4961968fa2ae54a0d060</cbc:ID>
+               <cbc:Name>Förnybara primära energiresurser som används som energikälla (PERE) (RPEE) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>1320</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e6b435226080444181592131d05f08eb</cbc:ID>
+               <cbc:Name>Förnybara primära energiresurser som används som råmaterial (PREM) (RPEM) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>7730</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>701c80cae8304ae3b503b27c899ae718</cbc:ID>
+               <cbc:Name>Icke-förnybara primära energiresurser som används som energikälla (PENRE) (NRPE) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>455</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1bf83089ac244219ae5f95354ea76799</cbc:ID>
+               <cbc:Name>Användning av förnybara primära energiresurser-total (PERT) (TPE) (A1-3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>9050</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>50002e312e2a4c948e0c87c174bc7395</cbc:ID>
+               <cbc:Name>Icke-förnybara primära energiresurser som används som råmaterial (PENRM) (NRPM) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3d230b5cbfc04ee380a7a91e52c6e50e</cbc:ID>
+               <cbc:Name>Användning av icke-förnybara primära energiresurser-total (PENRT) (TRPE) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>455</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>9d648cbc1413409da19bde803c88e983</cbc:ID>
+               <cbc:Name>Sekundära material (SM) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>d587cbefcf0a48e7a4af7d894bb83bf3</cbc:ID>
+               <cbc:Name>Förnybara sekundära bränslen (RSF) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>26a4f44b945843538a6bf8fcadc13092</cbc:ID>
+               <cbc:Name>Icke-förnybara sekundära bränslen (NRSF) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>dd257c0932254ac98681ca738dd1e94b</cbc:ID>
+               <cbc:Name>Nettoanvändning av sötvatten (FW) (W) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>7,01</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>13a18b35d463426583a5b708331d6a43</cbc:ID>
+               <cbc:Name>Ofarligt avfall (NHW) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>1,05</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4588f0245b584b469422415742f1f587</cbc:ID>
+               <cbc:Name>Farligt avfall (HW) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0703</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cb3ce98a862f4f22a10bbb9167d6cec4</cbc:ID>
+               <cbc:Name>Radioaktivt avfall (RW) (A1-A3, per m3 produkt) SS-EN 15804</cbc:Name>
+               <cbc:Value>0,00176</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bafc5eed63194a33ac0d8c2fe175f7d1</cbc:ID>
+               <cbc:Name>Komponenter för återanvändning (CR) (A1-A3, per m3 produkt) enligt SS-EN15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>97fb41e116a94091bb418054b4ea4610</cbc:ID>
+               <cbc:Name>Material för materialåtervinning (MR) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,313</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>e41bb1d98d10414897e5a534339a765e</cbc:ID>
+               <cbc:Name>Material för energiåtervinning (MER) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,381</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b4da73a3900b42bcaba9fdb65ce66185</cbc:ID>
+               <cbc:Name>Exporterad elektrisk energi (EEE) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>fe6a3d252bbf4fe5abadacff37b35f7f</cbc:ID>
+               <cbc:Name>Exporterad värmeenergi (ETE) (A1-A3, per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0858</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3967ab0709f643048c1b73911970fa4f</cbc:ID>
+               <cbc:Name>Biogent kolinnehåll i produkten (per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>201</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1b926d9a95f743f1945809daeeadc62e</cbc:ID>
+               <cbc:Name>Biogent kolinnehåll i förpackningar (per m3 produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Företagsegenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f1a130725d374acbb8b24055648a6c3c</cbc:ID>
+               <cbc:Name>Svenskt Trä-ID</cbc:Name>
+               <cbc:Value>SE00286</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/klimatdatabas/">bb545d60f3c8439294cf89a61e088715</cbc:ID>
+               <cbc:Name>Boverkets Resurs-ID</cbc:Name>
+               <cbc:Value>6000000192</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/om-klimatdatabas/">73ec5ed994c7416d8658401bc2d7a818</cbc:ID>
+               <cbc:Name>Boverket - Klimatpåverkan GWP-GHG, konservativt värde (A1-A3, per kg produkt)</cbc:Name>
+               <cbc:Value>0,0919</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>92a11c9dfb6b4f07b5da43371ed87bc4</cbc:ID>
+               <cbc:Name>Boverket - Omräkningsfaktor</cbc:Name>
+               <cbc:Value>455</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/om-klimatdatabas/">b3637388a8c74edea3050f730ff7b9cd</cbc:ID>
+               <cbc:Name>Boverket - Klimatpåverkan GWP-GHG, konservativt värde ( A1-A3, per m³ produkt)</cbc:Name>
+               <cbc:Value>41,8</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.boverket.se/sv/klimatdeklaration/klimatdatabas/om-klimatdatabas/">b178ce79e0074d3180d34bbf129028b7</cbc:ID>
+               <cbc:Name>Boverket - Teknisk livslängd</cbc:Name>
+               <cbc:Value>&gt;50</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ab48e9f99d0549d49de4174c329de4af</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - registreringsnummer</cbc:Name>
+               <cbc:Value>S-P-02657</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="GWP-GHG (per kg, A1-A3)">0ef8add5d430456a818824f68a4a7726</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - Klimatpåverkan GWP-GHG (A1-A3, per kg produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0605</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cc71108dca7545e0abfd315f49e2f65d</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - Omräkningsfaktor  enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>489</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5e003a861f8e472ab8f6e142a9da8432</cbc:ID>
+               <cbc:Name>Svenskt Trä EPD - Klimatpåverkan GWP-GHG ( A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>29,6</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>8ce654c31aa446849db3f0b2a1cd9298</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - total (GWP-total) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>-743</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2c894794995242b29b574174364d963d</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - fossila bränslen (GWP-fossil) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>29,58</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5877cf8510054a5886a4974faf52e4bf</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - biogen (GWP-biogenic) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>-773</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>801feb4f88d645d1a2bb86daa9647beb</cbc:ID>
+               <cbc:Name>Svenskt Trä - Global uppvärmningspotential - markanvändning och förändrad markanvändning (GWP-luluc) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,271</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b4c1bbc4fc344862a23a7e059d026233</cbc:ID>
+               <cbc:Name>Svenskt Trä - Utarmningspotential för det stratosfäriska ozonskiktet (ODP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8,9e-006</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>53a5adbb63754d458769e26509ecea91</cbc:ID>
+               <cbc:Name>Svenskt Trä - Försurningspotential, ackumulerad överskridning (AP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,276</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5607d4cb69ef49bbb0e97ad5128600b6</cbc:ID>
+               <cbc:Name>Svenskt Trä - Eutrofieringspotential, del av näringsämnen som når sötvattenslutförvaring (EP-freshwater) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,00375</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b9de238bf0fd4a4b80f7c9c697c4c043</cbc:ID>
+               <cbc:Name>Svenskt Trä - Eutrofieringspotential, del av näringsämnen som når saltvattenslutförvaring (EP-marine) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0887</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a1e7639690734e93a19f12b4ef4aa3b4</cbc:ID>
+               <cbc:Name>Svenskt Trä - Eutrofieringspotetial, ackumulerat överskridande (EP-terrestrial) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,97</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b0ff11b261a843c4af3afb89596f20ca</cbc:ID>
+               <cbc:Name>Svenskt Trä - Bildningspotential av troposfäriskt ozon (POCP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,296</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>edb1923ed45d4162b8ee62bcca9de2f2</cbc:ID>
+               <cbc:Name>Svenskt Trä - Abiotisk utarmningspotential för icke-fossila resurser - mineraler och metaller (ADP-minerals &amp; metals) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,00019</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cf03de6a1e57453189ba500ab81d37f6</cbc:ID>
+               <cbc:Name>Svenskt Trä - Abiotisk utarmningspotential för fossila resurser (ADP-fossil) (A1-A3, per m³ produkt) enligt SS-EN15804</cbc:Name>
+               <cbc:Value>866</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>224cb738826d4c128ed433bccb0c0e3a</cbc:ID>
+               <cbc:Name>Svenskt Trä - Vattenanvändning, deprivationspotential, deprivation-vägd vattenförbrukning (WDP) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8,05</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7abefe48f7a64540be279b19ddc5959d</cbc:ID>
+               <cbc:Name>Svenskt Trä - Förnybara primära energiresurser som används som energikälla (PERE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>252</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5c0d6f7f1bf6461aa9ef871eba6622fb</cbc:ID>
+               <cbc:Name>Svenskt Trä - Förnybara primära energiresurser som används som råmaterial (PREM) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8100</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1c603ede001747739fbaf11028d5f281</cbc:ID>
+               <cbc:Name>Svenskt Trä - Användning av förnybara primära  energiresurser - total (PERT) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>8350</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>100dbf00926945719d47dc89f9915ad6</cbc:ID>
+               <cbc:Name>Svenskt Trä - Icke-förnybara primära energiresurser som används som energikälla (PENRE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>900</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>1779dfe4b2a14521943968793aa3633b</cbc:ID>
+               <cbc:Name>Svenskt Trä - Icke-förnybara primära energiresurser som används som råmaterial (PENRM) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>77170fcd8af34e9183880c160b39dee8</cbc:ID>
+               <cbc:Name>Svenskt Trä - Användning av icke-förnybara energiresurser-total (PENRT) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>900</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a986ae2f52674286894f1ef7dae72b5e</cbc:ID>
+               <cbc:Name>Svenskt Trä - Sekundära material (SM) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>10aca107548444d2979b34102d918136</cbc:ID>
+               <cbc:Name>Svenskt Trä - Förnybara sekundära bränslen (RSF) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>66d6989c40704f359576e6a423d9bd85</cbc:ID>
+               <cbc:Name>Svenskt Trä - Icke-förnybara sekundära bränslen (NRSF) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>2c75bb82814c4db6a50bd33113d95724</cbc:ID>
+               <cbc:Name>Svenskt Trä - Nettoanvändning av sötvatten (FW) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0298</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>a13b887512aa4f4b9e26423102dafbf0</cbc:ID>
+               <cbc:Name>Svenskt Trä - Farligt avfall (HW) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,0017</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>4681379549f04f67bce3eb39136512a4</cbc:ID>
+               <cbc:Name>Svenskt Trä - Ofarligt avfall (NHW) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>11,5</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b9c4294cf3244ea1bbfd001720a45623</cbc:ID>
+               <cbc:Name>Svenskt Trä - Radioaktivt avfall (RW) (A1-A3, per m³ produkt) enligt SS-EN 15804)</cbc:Name>
+               <cbc:Value>0,00884</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>7529ce0862784dbb9970b3034fff543e</cbc:ID>
+               <cbc:Name>Svenskt Trä - Komponenter för återanvändning (CR) (A1-A3, per m³ produkt) enligt SS-EN15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>6a16b7c47fe94317a7febf3f7e831612</cbc:ID>
+               <cbc:Name>Svenskt Trä - Material för materialåtervinning (MR) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>2,78</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bb8daef065f648dda243ba30031b685a</cbc:ID>
+               <cbc:Name>Svenskt Trä - Material för energiåtervinning (MER) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>1,24</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f2fcd2f34c5f45cf99c7ff7a32a99afd</cbc:ID>
+               <cbc:Name>Svenskt Trä - Exporterad elektrisk energi (EEE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>25ba10082a274ff99f589b121e355edc</cbc:ID>
+               <cbc:Name>Svenskt Trä - Exporterad värmeenergi (ETE) (A1-A3, per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>56,3</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>45d1e4b87c02411db947791017cb3d01</cbc:ID>
+               <cbc:Name>Svenskt Trä - Biogent kolinnehåll i produkten (per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>211</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>843d6364409a4e3ba78cc24a1cea5982</cbc:ID>
+               <cbc:Name>Svenskt Trä - Biogent kolinnehåll i förpackning (per m³ produkt) enligt SS-EN 15804</cbc:Name>
+               <cbc:Value>0,7</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID schemeDataURI="https://www.kemi.se/lagar-och-regler/lagstiftningar-inom-kemikalieomradet/eu-gemensam-lagstiftning/reach-forordningen/kort-om-reach-forordningen">7913c781fe8b424584e6e046a8e1af72</cbc:ID>
+               <cbc:Name>Svenskt Trä - Innehåll av farliga ämnen enligt REACH Kandidatförteckning</cbc:Name>
+               <cbc:Value>0</cbc:Value>
+               <cbc:ValueQualifier>Miljö - Generiska egenskaper</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>28c2a3c20fae4a1c99c3d4de148d907a</cbc:ID>
+               <cbc:Name>VilmaBas-id</cbc:Name>
+               <cbc:Value>VB1972</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>318579ddc3eb44a3b014d8671f8aa120</cbc:ID>
+               <cbc:Name>Varugrupp BK04</cbc:Name>
+               <cbc:Value>02105 - Hållfasthetsklass C24</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5e64a719bfd244aebf4f8b461387e823</cbc:ID>
+               <cbc:Name>Namn enligt Trägruppen</cbc:Name>
+               <cbc:Value>Konstruktionsvirke C24</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b5813e1f37b148a3bac0f810bf9b2f8a</cbc:ID>
+               <cbc:Name>Tjocklek</cbc:Name>
+               <cbc:Value>45</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>eb9e3299975e4e5a82af1f7fcf154e13</cbc:ID>
+               <cbc:Name>Total bredd</cbc:Name>
+               <cbc:Value>120</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>b7d210e163304225b089748aa54ce6f0</cbc:ID>
+               <cbc:Name>Täckande bredd</cbc:Name>
+               <cbc:Value>120</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>40fe4d31cd8745448327add3dd6e4ea6</cbc:ID>
+               <cbc:Name>Träslag - VilmaBas</cbc:Name>
+               <cbc:Value>Gran</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>55ab61bb41ab43b88356414518f11111</cbc:ID>
+               <cbc:Name>Hållfasthetsklass</cbc:Name>
+               <cbc:Value>C24-T2</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>5c8db52f694943ae9a8151e526c151ad</cbc:ID>
+               <cbc:Name>Hyvelprofil</cbc:Name>
+               <cbc:Value>Dimensionshyvlat</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>ac0ae538bb874c75b07c266b896852d6</cbc:ID>
+               <cbc:Name>Ytskikt</cbc:Name>
+               <cbc:Value>Fyra hyvlade sidor med fyra rundade hörn, radie 4 mm</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>563aa64904cc4c40bcc5e63ba4c8253d</cbc:ID>
+               <cbc:Name>Efterbehandling</cbc:Name>
+               <cbc:Value>Obehandlad</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>20e6393d43304d5e9dcef6af1a52a4ff</cbc:ID>
+               <cbc:Name>Målfuktkvot</cbc:Name>
+               <cbc:Value>16</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>87dc48d4210f40aca9b944e42a70190a</cbc:ID>
+               <cbc:Name>Prestandadeklaration</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>30a0388dc27a432cbd82f3d43d63b38b</cbc:ID>
+               <cbc:Name>CE märkning på förpackning</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>cf7c8d53f77a4545acd540eda79ad766</cbc:ID>
+               <cbc:Name>CE-märkning på produkten</cbc:Name>
+               <cbc:Value>Ja</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>f51aa55692344594975fc5b998d7a658</cbc:ID>
+               <cbc:Name>Area på profil</cbc:Name>
+               <cbc:Value>0,0054</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>3d9373e915904aa0b8a0112ec61bee86</cbc:ID>
+               <cbc:Name>Vikt per meter</cbc:Name>
+               <cbc:Value>2,484</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+            <cac:AdditionalItemProperty>
+               <cbc:ID>bb4464ab438341d5a7fce867b25aeb47</cbc:ID>
+               <cbc:Name>Vikt per m³</cbc:Name>
+               <cbc:Value>460</cbc:Value>
+               <cbc:ValueQualifier>VilmaBas</cbc:ValueQualifier>
+            </cac:AdditionalItemProperty>
+         </cac:Item>
+      </cac:CatalogueLine>
+   </ubl:Catalogue>
+</sbdh:StandardBusinessDocument>

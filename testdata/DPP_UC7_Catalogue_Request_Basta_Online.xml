@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StandardBusinessDocument xmlns="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader">
+	<StandardBusinessDocumentHeader>
+		<HeaderVersion>1.0</HeaderVersion>
+		<Sender>
+			<Identifier Authority="iso6523-actorid-upis">0007:5560339086</Identifier>
+		</Sender>
+		<Receiver>
+			<Identifier Authority="iso6523-actorid-upis">0007:5564395936</Identifier>
+		</Receiver>
+		<DocumentIdentification>
+			<Standard>urn:oasis:names:specification:ubl:schema:xsd:CatalogueRequest-2</Standard>
+			<TypeVersion>2.4</TypeVersion>
+			<InstanceIdentifier>GNE13KLIMA_20260120_120000-01</InstanceIdentifier>
+			<Type>CatalogueRequest</Type>
+			<CreationDateAndTime>2026-01-20T11:00:00Z</CreationDateAndTime>
+		</DocumentIdentification>
+		<BusinessScope>
+			<Scope>
+				<Type>DOCUMENTID</Type>
+				<InstanceIdentifier>urn:oasis:names:specification:ubl:schema:xsd:CatalogueRequest-2::CatalogueRequest##urn:fdc:peppol.eu:poacc:trns:cataloguerequest:3::2.4</InstanceIdentifier>
+				<Identifier>busdox-docid-qns</Identifier>
+			</Scope>
+			<Scope>
+				<Type>PROCESSID</Type>
+				<InstanceIdentifier>urn:www.nesubl.eu:profiles:profile3:ver2.0</InstanceIdentifier>
+				<Identifier>cenbii-procid-ubl</Identifier>
+			</Scope>
+			<Scope>
+				<Type>COUNTRY_C1</Type>
+				<InstanceIdentifier>SE</InstanceIdentifier>
+			</Scope>
+		</BusinessScope>
+	</StandardBusinessDocumentHeader>
+
+	<ubl:CatalogueRequest
+		xmlns:ubl="urn:oasis:names:specification:ubl:schema:xsd:CatalogueRequest-2"
+		xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+		xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+		xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2">
+
+		<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:cataloguerequest:3</cbc:CustomizationID>
+		<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_w_request:3</cbc:ProfileID>
+		<cbc:ID>99fdd451-87ba-589b-23fc-gne13klima</cbc:ID>
+		<cbc:IssueDate>2026-01-20</cbc:IssueDate>
+		<cbc:IssueTime>11:00:00.000Z</cbc:IssueTime>
+
+		<cac:ReceiverParty>
+			<cbc:EndpointID schemeID="0007">5564395936</cbc:EndpointID>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="0007">5564395936</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>BEAst AB</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:ReceiverParty>
+
+		<cac:ProviderParty>
+			<cbc:EndpointID schemeID="0007">5560339086</cbc:EndpointID>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="0007">5560339086</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>Skanska Sverige AB</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:ProviderParty>
+
+		<cac:CatalogueRequestLine>
+			<cbc:ID>1</cbc:ID>
+			<cac:Item>
+				<cac:StandardItemIdentification>
+					<cbc:ID schemeID="0160">7391479720869</cbc:ID>
+					<!-- https://www.gs1.org/services/verified-by-gs1/results?gtin=7391479720869 -->
+				</cac:StandardItemIdentification>
+				<cac:ManufacturerParty>
+					<!-- BASTAonline AB, org.nr 556719-5697 används i exemplet -->
+					<cac:PartyIdentification>
+						<cbc:ID schemeID="0007">5567195697</cbc:ID>
+					</cac:PartyIdentification>
+				</cac:ManufacturerParty>
+			</cac:Item>
+		</cac:CatalogueRequestLine>
+
+	</ubl:CatalogueRequest>
+</StandardBusinessDocument>
